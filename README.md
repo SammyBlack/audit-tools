@@ -1,5 +1,5 @@
 # Tools for auditors (Scale QC team)
-## Version 3.1.0
+## Version 3.2.0
 
 ## For all auditors
 - Automatically hide "External Feedback" box in Bulk Audit
@@ -8,9 +8,9 @@
 - Lookup task in Outlier: `<ALT+L>` (or `<OPTION+L>` on Mac)
 
 ## For leads/validators
-- Lookup project in OpsHub: `<ALT+K>` (or `<OPTION+K>` on Mac)
+- Lookup project in Ops Hub: `<ALT+K>` (or `<OPTION+K>` on Mac)
 - Adjust date range for project lookup in popup
-- Lookup rubric in OpsHub: `<ALT+R>` (or `<OPTION+R>` on Mac)
+- Lookup rubric in Ops Hub: `<ALT+R>` (or `<OPTION+R>` on Mac)
 
 ## Credits
 - Original bash scripts by Samson Black, February 2025
