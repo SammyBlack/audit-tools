@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const lookupMode = document.getElementById("lookupMode").value;
         const projectEnabled = document.getElementById("projectEnabled").checked;
         const delimiterTooltipsEnabled = document.getElementById("delimiterTooltipsEnabled").checked;
-        const projectDays = parseInt(document.getElementById("projectDays").value) || 2;
+        const projectDays = parseInt(document.getElementById("projectDays").value) || 5;
       
         chrome.storage.sync.set({hideEnabled,
                                  selectabilityEnabled,
